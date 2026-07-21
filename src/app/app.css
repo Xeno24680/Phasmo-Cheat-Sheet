@@ -1,0 +1,269 @@
+.Überschrift{
+    transform: translate(70px,30px);
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    text-decoration: underline;
+    font-variant: small-caps;
+    text-transform: capitalize;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.parent {
+    display: grid;
+    transform: translate(70px, 50px);
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    max-width: 1700px;
+    min-height: 700px;
+    gap: 8px;
+}
+    
+.div1 {
+    grid-row: 1 / 2;
+    padding: 20px;
+    border: 2px dashed rgba(28,110,164,0.41);
+}
+
+.Evidence {
+    
+}
+
+.EvidenceÜberschrift {
+    margin-top: 0;
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    text-decoration: underline;
+    font-variant: small-caps;
+    text-transform: capitalize;
+}
+
+.Checkboxen{
+    margin-top: 0;
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    text-decoration: normal;
+    font-variant: small-caps;
+    text-transform: capitalize;
+}
+
+.EMF-Evidence {
+  text-decoration: normal;
+}
+
+.EMF-Evidence.wahr {
+  text-decoration: underline;
+}
+
+.EMF-Evidence.unwahr {
+  text-decoration: line-through;
+}
+
+.DOTS-Projector {
+  text-decoration: normal;
+}
+
+.DOTS-Projector.wahr {
+  text-decoration: underline;
+}
+
+.DOTS-Projector.unwahr {
+  text-decoration: line-through;
+}
+
+.Ultraviolet {
+  text-decoration: normal;
+}
+
+.Ultraviolet.wahr {
+  text-decoration: underline;
+}
+
+.Ultraviolet.unwahr {
+  text-decoration: line-through;
+}
+
+.Freezing-Temperatures {
+  text-decoration: normal;
+}
+
+.Freezing-Temperatures.wahr {
+  text-decoration: underline;
+}
+
+.Freezing-Temperatures.unwahr {
+  text-decoration: line-through;
+}
+
+.Ghost-Orb {
+  text-decoration: normal;
+}
+
+.Ghost-Orb.wahr {
+  text-decoration: underline;
+}
+
+.Ghost-Orb.unwahr {
+  text-decoration: line-through;
+}
+
+.Ghost-Writing {
+  text-decoration: normal;
+}
+
+.Ghost-Writing.wahr {
+  text-decoration: underline;
+}
+
+.Ghost-Writing.unwahr {
+  text-decoration: line-through;
+}
+
+.Spirit-Box {
+  text-decoration: normal;
+}
+
+.Spirit-Box.wahr {
+  text-decoration: underline;
+}
+
+.Spirit-Box.unwahr {
+  text-decoration: line-through;
+}
+
+.div2 {
+    grid-column: 2;
+    grid-row: 1 / 4;
+    padding: 20px;
+    border: 2px dashed rgba(28,110,164,0.41);
+}
+
+.div3 {
+    grid-column: 3 / 5;
+    grid-row: 1 / 4;
+    padding: 20px;
+    border: 2px dashed rgba(28,110,164,0.41);
+
+    margin-top: 0;
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    text-decoration: underline;
+    font-variant: small-caps;
+    text-transform: capitalize;
+}
+
+.evidence-item {
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.confirmed {
+    color: green;
+    font-weight: bold;
+}
+
+.excluded {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.div4 {
+    grid-row: 2/4;
+    padding: 20px;
+    border: 2px dashed rgba(28,110,164,0.41);
+}
+
+.HuntÜberschrift{
+    margin-top: 0;
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    text-decoration: underline;
+    font-variant: small-caps;
+    text-transform: capitalize;
+}
+
+.AvgSanityÜberschrift{
+    margin-top: 0;
+    font-family: Georgia, serif;
+    text-decoration: underline;
+    font-variant: small-caps;
+    text-transform: capitalize;
+}
+
+.slider-value{
+  display: inline-block;
+  font-size: large;
+  margin-top: 0;
+  font-family: Georgia, serif;
+  text-decoration: underline;
+  font-variant: small-caps;
+  text-transform: capitalize;
+  transform: translate(0.6em, -6px);
+}
+
+.Slider{
+    width: 87%;
+}
+
+.WalkingSpeedÜberschrift{
+  margin-top: 0;
+    font-family: Georgia, serif;
+    text-decoration: underline;
+    font-variant: small-caps;
+    text-transform: capitalize;
+}
+
+.SpeedButtonLangsam,
+.SpeedButtonNormal,
+.SpeedButtonSchnell {
+  width: 88px;
+  height: 30px;
+  margin: 4px;
+  margin-top: 0;
+  font-family: Georgia, serif;
+  text-decoration: underline;
+  font-variant: small-caps;
+  text-transform: capitalize;
+}
+
+.active {
+  opacity: 0.5;
+}
+
+.HuntCooldownÜberschrift{
+  margin-top: 4px;
+    font-family: Georgia, serif;
+    text-decoration: underline;
+    font-variant: small-caps;
+    text-transform: capitalize;
+}
+
+.Incense{
+  margin-top: 4px;
+    display: inline-block;
+    font-family: Georgia, serif;
+    text-decoration: underline;
+    font-variant: small-caps;
+    text-transform: capitalize;
+    transform: translateY(-2px);
+  
+}
+
+.SliderC{
+    width: 87%;
+}
+
+.SliderCI{
+    width: 87%;
+}
+        
+
+
+

@@ -1,0 +1,333 @@
+<h1 class="Überschrift">Phasmo Cheat Sheet</h1>
+
+
+
+
+<div class="parent">
+
+    <div class="div1">
+      <div class="Evidence">
+          <h2 class="EvidenceÜberschrift"> Evidence:</h2>
+          <div class="Checkboxen">
+            <div class="EMF-Evidence" [class.wahr]="emfState === 1" [class.unwahr]="emfState === 2" (click)="cycleEMF()">
+                 EMF Level 5
+            </div>
+
+            <div class="DOTS-Projector" [class.wahr]="dotsState === 1" [class.unwahr]="dotsState === 2" (click)="cycleDOTS()">
+                 D.O.T.S Projector
+            </div>
+
+            <div class="Ultraviolet" [class.wahr]="uvState === 1" [class.unwahr]="uvState === 2" (click)="cycleUV()">
+                 Ultraviolet
+            </div>
+
+            <div class="Freezing-Temperatures" [class.wahr]="freezingState === 1" [class.unwahr]="freezingState === 2" (click)="cycleFREEZING()">
+                 Freezing Temperatures
+            </div>
+
+            <div class="Ghost-Orb" [class.wahr]="ghostOrbState === 1" [class.unwahr]="ghostOrbState === 2" (click)="cycleGHOSTORB()">
+                 Ghost Orb
+            </div>
+
+            <div class="Ghost-Writing"  [class.wahr]="ghostWritingState === 1" [class.unwahr]="ghostWritingState === 2" (click)="cycleGHOSTWRITING()">
+                 Ghost Writing
+            </div>
+
+            <div class="Spirit-Box" [class.wahr]="spiritBoxState === 1" [class.unwahr]="spiritBoxState === 2" (click)="cycleSPIRITBOX()">
+                 Spirit Box
+            </div>
+          </div>
+      </div>
+    </div>
+
+    <div class="div2">2</div>
+
+    <div class="div3">
+         @if (emfState !== 1 && dotsState !== 2 && uvState  !== 1 && freezingState !== 2 && ghostOrbState !== 1 && ghostWritingState  !== 2 && spiritBoxState  !== 1 &&
+                avgSanity <= 50 && ((geschwindigkeit === 'langsam') || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Aswang
+            </div>
+        }
+
+         @if (emfState !== 1 && dotsState !== 2 && uvState  !== 2 && freezingState !== 1 && ghostOrbState !== 2 && ghostWritingState  !== 1 && spiritBoxState  !== 1 &&
+                avgSanity <= 87 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Banshee
+            </div>
+        }
+
+         @if (emfState !== 2 && dotsState !== 1 && uvState  !== 1 && freezingState !== 1 && ghostOrbState !== 2 && ghostWritingState  !== 1 && spiritBoxState  !== 2 &&
+                avgSanity <= 65 && ((geschwindigkeit === 'langsam') || geschwindigkeit === 'normal' || geschwindigkeit === 'schnell' || geschwindigkeit === 'normal')
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Dayan
+            </div>
+        }
+
+         @if (emfState !== 1 && dotsState !== 1 && uvState  !== 2 && freezingState !== 2 && ghostOrbState !== 1 && ghostWritingState  !== 2 && spiritBoxState  !== 1 &&
+                avgSanity <= 100 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'egal' ) 
+                && huntCooldown >= 20 && huntDelay >= 60) {
+            <div>
+                Demon
+            </div>
+        }
+
+         @if (emfState !== 1 && dotsState !== 2 && uvState  !== 1 && freezingState !== 1 && ghostOrbState !== 1 && ghostWritingState  !== 2 && spiritBoxState  !== 2 &&
+                avgSanity <= 40 && ((geschwindigkeit === 'langsam') || geschwindigkeit === 'schnell' || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Deogen
+            </div>
+        }
+
+         @if (emfState !== 2 && dotsState !== 1 && uvState  !== 2 && freezingState !== 1 && ghostOrbState !== 1 && ghostWritingState  !== 1 && spiritBoxState  !== 2 &&
+                avgSanity <= 60 && ((geschwindigkeit === 'langsam') || geschwindigkeit === 'normal' || geschwindigkeit === 'schnell' || geschwindigkeit === 'egal')
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Gallu
+            </div>
+        }
+
+         @if (emfState !== 2 && dotsState !== 2 && uvState  !== 2 && freezingState !== 1 && ghostOrbState !== 1 && ghostWritingState  !== 1 && spiritBoxState  !== 1 &&
+                avgSanity <= 50 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Goryo
+            </div>
+        }
+
+         @if (emfState !== 1 && dotsState !== 1 && uvState  !== 2 && freezingState !== 2 && ghostOrbState !== 2 && ghostWritingState  !== 1 && spiritBoxState  !== 1 &&
+                avgSanity <= 50 && ((geschwindigkeit === 'langsam') || geschwindigkeit === 'normal' || geschwindigkeit === 'schnell' || geschwindigkeit === 'egal')
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Hantu
+            </div>
+        }
+
+         @if (emfState !== 2 && dotsState !== 1 && uvState  !== 2 && freezingState !== 2 && ghostOrbState !== 1 && ghostWritingState  !== 1 && spiritBoxState  !== 1 &&
+                avgSanity <= 50 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'schnell' || geschwindigkeit === 'egal')
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Jinn
+            </div>
+        }
+
+         @if (emfState !== 1 && dotsState !== 1 && uvState  !== 2 && freezingState !== 1 && ghostOrbState !== 2 && ghostWritingState  !== 1 && spiritBoxState  !== 2 &&
+                avgSanity <= 70 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'schnell' || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Kormos
+            </div>
+        }
+
+         @if (emfState !== 1 && dotsState !== 1 && uvState  !== 1 && freezingState !== 1 && ghostOrbState !== 2 && ghostWritingState  !== 2 && spiritBoxState  !== 2 &&
+                avgSanity <= 60 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Mare
+            </div>
+        }
+
+         @if (emfState !== 1 && dotsState !== 1 && uvState  !== 1 && freezingState !== 2 && ghostOrbState !== 1 && ghostWritingState  !== 2 && spiritBoxState  !== 2 &&
+                avgSanity <= 50 && ((geschwindigkeit === 'langsam') ||geschwindigkeit === 'normal' ||  geschwindigkeit === 'schnell' || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Moroi
+            </div>
+        }
+
+         @if (emfState !== 2 && dotsState !== 1 && uvState  !== 2 && freezingState !== 1 && ghostOrbState !== 1 && ghostWritingState  !== 2 && spiritBoxState  !== 1 &&
+                avgSanity <= 50 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Myling
+            </div>
+        }
+
+         @if (emfState !== 2 && dotsState !== 1 && uvState  !== 2 && freezingState !== 1 && ghostOrbState !== 2 && ghostWritingState  !== 1 && spiritBoxState  !== 1 &&
+                avgSanity <= 50 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Obake
+            </div>
+        }
+
+         @if (emfState !== 1 && dotsState !== 2 && uvState  !== 2 && freezingState !== 1 && ghostOrbState !== 1 && ghostWritingState  !== 2 && spiritBoxState  !== 1 &&
+                avgSanity <= 65 && ((geschwindigkeit === 'langsam') || geschwindigkeit === 'schnell' || geschwindigkeit === 'egal')
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Obambo
+            </div>
+        }
+
+         @if (emfState !== 2 && dotsState !== 2 && uvState  !== 1 && freezingState !== 2 && ghostOrbState !== 1 && ghostWritingState  !== 1 && spiritBoxState  !== 1 &&
+                avgSanity <= 50 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Oni
+            </div>
+        }
+
+         @if (emfState !== 1 && dotsState !== 2 && uvState  !== 1 && freezingState !== 2 && ghostOrbState !== 1 && ghostWritingState  !== 1 && spiritBoxState  !== 2 &&
+                avgSanity <= 100 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Onryo
+            </div>
+        }
+
+         @if (emfState !== 1 && dotsState !== 2 && uvState  !== 2 && freezingState !== 1 && ghostOrbState !== 1 && ghostWritingState  !== 1 && spiritBoxState  !== 2 &&
+                avgSanity <= 50 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Phantom
+            </div>
+        }
+
+         @if (emfState !== 1 && dotsState !== 1 && uvState  !== 2 && freezingState !== 1 && ghostOrbState !== 1 && ghostWritingState  !== 2 && spiritBoxState  !== 2 &&
+                avgSanity <= 50 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Poltergeist
+            </div>
+        }
+
+         @if (emfState !== 2 && dotsState !== 2 && uvState  !== 1 && freezingState !== 1 && ghostOrbState !== 2 && ghostWritingState  !== 1 && spiritBoxState  !== 1 &&
+                avgSanity <= 65 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'schnell' || geschwindigkeit === 'egal')
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Raiju
+            </div>
+        }
+
+         @if (emfState !== 1 && dotsState !== 1 && uvState  !== 1 && freezingState !== 2 && ghostOrbState !== 2 && ghostWritingState  !== 2 && spiritBoxState  !== 1 &&
+                avgSanity <= 50 && ((geschwindigkeit === 'langsam') || geschwindigkeit === 'schnell' || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Revenant
+            </div>
+        }
+
+         @if (emfState !== 2 && dotsState !== 1 && uvState  !== 1 && freezingState !== 2 && ghostOrbState !== 1 && ghostWritingState  !== 2 && spiritBoxState  !== 1 &&
+                avgSanity <= 35 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Shade
+            </div>
+        }
+
+         @if (emfState !== 2 && dotsState !== 1 && uvState  !== 1 && freezingState !== 1 && ghostOrbState !== 1 && ghostWritingState  !== 2 && spiritBoxState  !== 2 &&
+                avgSanity <= 50 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 180) {
+            <div>
+                Spirit
+            </div>
+        }
+
+         @if (emfState !== 1 && dotsState !== 2 && uvState  !== 1 && freezingState !== 1 && ghostOrbState !== 2 && ghostWritingState  !== 2 && spiritBoxState  !== 1 &&
+                avgSanity <= 75 && ((geschwindigkeit === 'langsam') || geschwindigkeit === 'normal' || geschwindigkeit === 'schnell' || geschwindigkeit === 'egal')
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Thaye
+            </div>
+        }
+
+         @if (emfState !== 1 && dotsState !== 1 && uvState  !== 2 && freezingState !== 2 && ghostOrbState !== 2 && ghostWritingState  !== 1 && spiritBoxState  !== 2 &&
+                avgSanity <= 100 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                The Mimic
+            </div>
+        }
+
+         @if (emfState !== 2 && dotsState !== 1 && uvState  !== 1 && freezingState !== 2 && ghostOrbState !== 1 && ghostWritingState  !== 1 && spiritBoxState  !== 2 &&
+                avgSanity <= 50 && ((geschwindigkeit === 'langsam') || geschwindigkeit === 'schnell' || geschwindigkeit === 'egal')
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                The Twins
+            </div>
+        }
+
+         @if (emfState !== 2 && dotsState !== 2 && uvState  !== 1 && freezingState !== 1 && ghostOrbState !== 1 && ghostWritingState  !== 1 && spiritBoxState  !== 2 &&
+                avgSanity <= 50 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Wraith
+            </div>
+        }
+
+         @if (emfState !== 1 && dotsState !== 2 && uvState  !== 1 && freezingState !== 1 && ghostOrbState !== 2 && ghostWritingState  !== 1 && spiritBoxState  !== 2 &&
+                avgSanity <= 80 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Yokai
+            </div>
+        }
+
+         @if (emfState !== 1 && dotsState !== 2 && uvState  !== 1 && freezingState !== 2 && ghostOrbState !== 2 && ghostWritingState  !== 1 && spiritBoxState  !== 1 &&
+                avgSanity <= 50 && ((geschwindigkeit === 'normal') || geschwindigkeit === 'egal' )
+                && huntCooldown >= 25 && huntDelay >= 90) {
+            <div>
+                Yurei
+            </div>
+        }
+    </div>
+
+    <div class="div4">
+        <div class="Hunt">
+            <h2 class="HuntÜberschrift"> Hunt:</h2>
+            <div class="AvgSanity">
+                <h3 class="AvgSanityÜberschrift">AVG Sanity:</h3>
+                    <input class="Slider" type="range" min="0" max="100" step="1" [(ngModel)]="avgSanity">
+                <span class="slider-value">{{avgSanity}}</span>
+            </div>
+
+            <div class="WalkingSpeed">
+                <h3 class="WalkingSpeedÜberschrift">Walking Speed:</h3>
+                <input 
+                    class="SpeedButtonLangsam"
+                    [class.active]="geschwindigkeit === 'langsam'"
+                    (click)="setGeschwindigkeit('langsam')"
+                    type="button"
+                    value="Langsam">
+                <input 
+                    class="SpeedButtonNormal"
+                    [class.active]="geschwindigkeit === 'normal'"
+                    (click)="setGeschwindigkeit('normal')"
+                    type="button"
+                    value="Normal">
+                <input 
+                    class="SpeedButtonSchnell"
+                    [class.active]="geschwindigkeit === 'schnell'"
+                    (click)="setGeschwindigkeit('schnell')"
+                    type="button"
+                    value="Schnell">
+            </div>
+
+            <div class="HuntCooldown">
+                <h3 class="HuntCooldownÜberschrift">Hunt Cooldown:</h3>
+                <input type="checkbox" [(ngModel)]="incense">
+                <label class="Incense"> Incense </label>
+                <p>
+                    @if(incense === false){
+                        <h5 class="Incense">Hunt Cooldown:</h5>
+                        <br>
+                        <input class="SliderC" type="range" min="0" max="25" step="1" [(ngModel)]="huntCooldown">
+                        <span class="slider-value">{{huntCooldown}}</span>
+                    }
+
+                    @if(incense === true){
+                        <h5 class="Incense">Hunt Delay:</h5>
+                        <br>
+                        <input class="SliderCI" type="range" min="0" max="180" step="1" [(ngModel)]="huntDelay">
+                        <span class="slider-value">{{huntDelay}}</span>
+                    }
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+    
